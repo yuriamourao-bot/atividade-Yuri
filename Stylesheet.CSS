@@ -1,0 +1,28 @@
+body{
+    
+    background-image: url("WhatsApp\ Image\ 2025-09-09\ at\ 16.47.jpg");
+    background-repeat: no-repeat; background-attachment: fixed; background-size: cover;
+
+    color: rgb(255, 255, 255);
+
+    font-size: large;
+    font-family:"Bahnschrift", "Arial", sans-serif;
+
+    h2 {
+        color: rgb(47, 47, 119);
+        text-decoration: underline
+    }
+
+    h3{
+        color: rgb(47, 47, 119)
+    }
+
+    img{
+        width: 200px;
+        border: rgb(255, 255, 255) solid 2px;
+    }
+
+    div{
+        justify-content: center; display: flex; 
+        }
+}
